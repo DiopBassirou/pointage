@@ -1,16 +1,23 @@
-# new_project
+# Application Mobile de Pointage – Flutter
 
-A new Flutter project.
+Application mobile de pointage développée avec Flutter,
+connectée à un backend déployé via une API REST.
 
-## Getting Started
+# Fonctionnalités
+- Pointage arrivée / sortie
+- Communication avec une API REST
+- Gestion des données utilisateur
+- Logique métier de pointage
+- Application compilée en APK et testée sur téléphone Android
 
-This project is a starting point for a Flutter application.
+# Technologies
+- Flutter (Dart)
+- API REST
+- Backend déployé
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Exécution du projet
+```bash
+git clone https://github.com/DiopBassirou/pointage.git
+cd pointage
+flutter pub get
+flutter run
